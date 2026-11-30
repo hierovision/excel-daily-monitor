@@ -1,36 +1,36 @@
 {
   "date": "2026-11-30",
   "first_activity_at": "10:32:07",
-  "last_activity_at": "11:32:40",
-  "span_minutes": 61,
+  "last_activity_at": "11:46:20",
+  "span_minutes": 74,
   "measured_quiz_minutes": 0,
-  "reading_minutes_low": 40,
-  "reading_minutes_high": 58,
-  "active_minutes_low": 40,
-  "active_minutes_high": 58,
+  "reading_minutes_low": 54,
+  "reading_minutes_high": 72,
+  "active_minutes_low": 54,
+  "active_minutes_high": 72,
   "sessions": [
     {
       "start": "10:32",
-      "end": "11:32",
-      "minutes": 61,
-      "minutes_low": 40,
-      "minutes_high": 58
+      "end": "11:46",
+      "minutes": 74,
+      "minutes_low": 54,
+      "minutes_high": 72
     }
   ],
   "by_course": [
     {
       "course": "Geometry EHS",
       "measured_quiz_minutes": 0,
-      "reading_minutes_low": 40,
-      "reading_minutes_high": 58,
-      "active_minutes_low": 40,
-      "active_minutes_high": 58,
-      "pages_viewed": 5,
+      "reading_minutes_low": 54,
+      "reading_minutes_high": 72,
+      "active_minutes_low": 54,
+      "active_minutes_high": 72,
+      "pages_viewed": 6,
       "quiz_submissions": []
     }
   ],
   "event_counts": {
-    "page_viewed": 5,
+    "page_viewed": 6,
     "quiz_viewed": 0,
     "quiz_submitted": 0,
     "other": 0
