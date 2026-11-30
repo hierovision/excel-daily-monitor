@@ -27,6 +27,24 @@
       "item": "4.2 Triangle Similarity Criteria: AA, SAS & SSS",
       "course": "Geometry EHS",
       "context_id": "193358"
+    },
+    {
+      "id": "28935771",
+      "at_utc": "2026-11-30T16:26:08.282Z",
+      "at": "2026-11-30T11:26:08",
+      "kind": "page_viewed",
+      "item": "4.3 Proportional Reasoning with Similar Figures",
+      "course": "Geometry EHS",
+      "context_id": "193352"
+    },
+    {
+      "id": "28936116",
+      "at_utc": "2026-11-30T16:32:40.991Z",
+      "at": "2026-11-30T11:32:40",
+      "kind": "page_viewed",
+      "item": "4.4 Scale Factor Effects: Length, Area & Volume",
+      "course": "Geometry EHS",
+      "context_id": "193354"
     }
   ]
 }
