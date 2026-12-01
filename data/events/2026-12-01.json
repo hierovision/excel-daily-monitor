@@ -36,6 +36,15 @@
       "item": "Module 5 Overview",
       "course": "Geometry EHS",
       "context_id": "193364"
+    },
+    {
+      "id": "29003251",
+      "at_utc": "2026-12-01T18:55:13.827Z",
+      "at": "2026-12-01T13:55:13",
+      "kind": "page_viewed",
+      "item": "5.1 Pythagorean Theorem",
+      "course": "Geometry EHS",
+      "context_id": "193367"
     }
   ]
 }

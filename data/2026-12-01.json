@@ -1,31 +1,31 @@
 {
   "date": "2026-12-01",
   "first_activity_at": "12:48:32",
-  "last_activity_at": "13:50:40",
-  "span_minutes": 62,
+  "last_activity_at": "13:55:13",
+  "span_minutes": 67,
   "measured_quiz_minutes": 31,
-  "reading_minutes_low": 15,
-  "reading_minutes_high": 30,
-  "active_minutes_low": 46,
-  "active_minutes_high": 61,
+  "reading_minutes_low": 20,
+  "reading_minutes_high": 35,
+  "active_minutes_low": 50,
+  "active_minutes_high": 65,
   "sessions": [
     {
       "start": "12:48",
-      "end": "13:50",
-      "minutes": 62,
-      "minutes_low": 46,
-      "minutes_high": 61
+      "end": "13:55",
+      "minutes": 67,
+      "minutes_low": 50,
+      "minutes_high": 65
     }
   ],
   "by_course": [
     {
       "course": "Geometry EHS",
       "measured_quiz_minutes": 31,
-      "reading_minutes_low": 15,
-      "reading_minutes_high": 30,
-      "active_minutes_low": 46,
-      "active_minutes_high": 61,
-      "pages_viewed": 2,
+      "reading_minutes_low": 20,
+      "reading_minutes_high": 35,
+      "active_minutes_low": 50,
+      "active_minutes_high": 65,
+      "pages_viewed": 3,
       "quiz_submissions": [
         {
           "item": "Module 4 Quiz",
@@ -35,7 +35,7 @@
     }
   ],
   "event_counts": {
-    "page_viewed": 2,
+    "page_viewed": 3,
     "quiz_viewed": 1,
     "quiz_submitted": 1,
     "other": 0
