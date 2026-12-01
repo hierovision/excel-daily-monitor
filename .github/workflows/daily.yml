@@ -57,21 +57,12 @@ jobs:
         run: node scrape.js
       - name: Summarize
         run: node summarize.js data/raw-events.json
-      - name: Upload failure evidence
-        if: failure()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
-        with:
-          name: scrape-failure
-          # trace.zip stays on the runner: traces embed full URLs/network bodies.
-          # console.log / network.log stay on the runner too: this repository is
-          # public, so their URLs and request bodies would be published as
-          # artifacts (2026-11-03 security pass).
-          path: |
-            data/failure/failure.json
-            data/failure/*.png
-            data/failure/*.html
-          if-no-files-found: ignore
-          retention-days: 14
+      # No failure artifact is uploaded (2026-12-01 security pass). This
+      # repository is public, so every artifact is published: failure.json
+      # carries non-token identifiers, and screenshots can contain student
+      # data. Evidence (failure.json, screenshots, HTML, traces) deliberately
+      # stays on the ephemeral runner — diagnose from the job log and the
+      # runner, never by publishing the capture.
       - name: Commit data (no-op when unchanged)
         run: |
           git config user.name "github-actions[bot]"

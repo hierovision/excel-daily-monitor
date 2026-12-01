@@ -54,7 +54,8 @@ assert(/cancel-in-progress:\s*false/.test(daily), "daily.yml queues schedule run
 assert(/contents:\s*write/.test(daily), "daily.yml keeps the data-commit permission");
 assert(/node scrape\.js/.test(daily), "daily.yml still scrapes");
 assert(/node summarize\.js/.test(daily), "daily.yml still summarizes");
-assert(/data\/failure\/failure\.json/.test(daily), "daily.yml still uploads failure evidence");
+assert(!/data\/failure\/failure\.json/.test(daily), "daily.yml uploads no failure evidence (public repo)");
+assert(!/actions\/upload-artifact/.test(daily), "daily.yml references no artifact upload action");
 assert(/git push/.test(daily), "daily.yml still commits data");
 
 assert(/pull_request:/.test(ci), "ci.yml runs on pull_request");
