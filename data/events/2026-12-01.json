@@ -18,6 +18,24 @@
       "item": "Module 4 Quiz",
       "course": "Geometry EHS",
       "context_id": "53802"
+    },
+    {
+      "id": "29002808",
+      "at_utc": "2026-12-01T18:50:18.298Z",
+      "at": "2026-12-01T13:50:18",
+      "kind": "quiz_submitted",
+      "item": "Module 4 Quiz",
+      "course": "Geometry EHS",
+      "context_id": "53802"
+    },
+    {
+      "id": "29002860",
+      "at_utc": "2026-12-01T18:50:40.893Z",
+      "at": "2026-12-01T13:50:40",
+      "kind": "page_viewed",
+      "item": "Module 5 Overview",
+      "course": "Geometry EHS",
+      "context_id": "193364"
     }
   ]
 }
