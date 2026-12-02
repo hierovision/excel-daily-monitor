@@ -27,6 +27,24 @@
       "item": "5.4 Trigonometric Ratios from Similarity",
       "course": "Geometry EHS",
       "context_id": "193361"
+    },
+    {
+      "id": "29061055",
+      "at_utc": "2026-12-02T17:52:24.594Z",
+      "at": "2026-12-02T12:52:24",
+      "kind": "page_viewed",
+      "item": "5.5 Solving Right Triangles",
+      "course": "Geometry EHS",
+      "context_id": "193368"
+    },
+    {
+      "id": "29061179",
+      "at_utc": "2026-12-02T17:54:03.226Z",
+      "at": "2026-12-02T12:54:03",
+      "kind": "page_viewed",
+      "item": "5.6 Applications",
+      "course": "Geometry EHS",
+      "context_id": "193360"
     }
   ]
 }
