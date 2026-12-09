@@ -1,39 +1,51 @@
 {
   "date": "2026-12-08",
   "first_activity_at": "20:03:10",
-  "last_activity_at": "20:03:10",
-  "span_minutes": 0,
-  "measured_quiz_minutes": 0,
-  "reading_minutes_low": 5,
-  "reading_minutes_high": 15,
-  "active_minutes_low": 5,
-  "active_minutes_high": 15,
+  "last_activity_at": "23:30:59",
+  "span_minutes": 208,
+  "measured_quiz_minutes": 208,
+  "reading_minutes_low": 0,
+  "reading_minutes_high": 0,
+  "active_minutes_low": 208,
+  "active_minutes_high": 208,
   "sessions": [
     {
       "start": "20:03",
-      "end": "20:03",
-      "minutes": 0,
-      "minutes_low": 5,
-      "minutes_high": 15
+      "end": "23:30",
+      "minutes": 208,
+      "minutes_low": 208,
+      "minutes_high": 208
     }
   ],
   "by_course": [
     {
       "course": "Biology EHS",
-      "measured_quiz_minutes": 0,
-      "reading_minutes_low": 5,
-      "reading_minutes_high": 15,
-      "active_minutes_low": 5,
-      "active_minutes_high": 15,
+      "measured_quiz_minutes": 208,
+      "reading_minutes_low": 0,
+      "reading_minutes_high": 0,
+      "active_minutes_low": 208,
+      "active_minutes_high": 208,
       "pages_viewed": 0,
-      "quiz_submissions": []
+      "quiz_submissions": [
+        {
+          "item": "Module 4 Quiz",
+          "at": "23:30"
+        }
+      ]
     }
   ],
   "event_counts": {
     "page_viewed": 0,
     "quiz_viewed": 1,
-    "quiz_submitted": 0,
+    "quiz_submitted": 1,
     "other": 0
   },
-  "submissions_and_grades": []
+  "submissions_and_grades": [
+    {
+      "kind": "quiz_submitted",
+      "item": "Module 4 Quiz",
+      "course": "Biology EHS",
+      "at": "23:30"
+    }
+  ]
 }
