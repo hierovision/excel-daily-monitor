@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "events": [
+    {
+      "id": "29366348",
+      "at_utc": "2026-12-09T17:44:58.300Z",
+      "at": "2026-12-09T12:44:58",
+      "kind": "page_viewed",
+      "item": "Writing Assignment #1 - Pedigree & Instructions",
+      "course": "Biology EHS",
+      "context_id": "192604"
+    },
+    {
+      "id": "29366467",
+      "at_utc": "2026-12-09T17:46:35.410Z",
+      "at": "2026-12-09T12:46:35",
+      "kind": "page_viewed",
+      "item": "Midterm Study Guide",
+      "course": "Geometry EHS",
+      "context_id": "193430"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "first_activity_at": "12:44:58",
+  "last_activity_at": "12:46:35",
+  "span_minutes": 2,
+  "measured_quiz_minutes": 0,
+  "reading_minutes_low": 5,
+  "reading_minutes_high": 15,
+  "active_minutes_low": 5,
+  "active_minutes_high": 15,
+  "sessions": [
+    {
+      "start": "12:44",
+      "end": "12:46",
+      "minutes": 2,
+      "minutes_low": 5,
+      "minutes_high": 15
+    }
+  ],
+  "by_course": [
+    {
+      "course": "Biology EHS",
+      "measured_quiz_minutes": 0,
+      "reading_minutes_low": 1,
+      "reading_minutes_high": 1,
+      "active_minutes_low": 1,
+      "active_minutes_high": 1,
+      "pages_viewed": 1,
+      "quiz_submissions": []
+    },
+    {
+      "course": "Geometry EHS",
+      "measured_quiz_minutes": 0,
+      "reading_minutes_low": 4,
+      "reading_minutes_high": 14,
+      "active_minutes_low": 4,
+      "active_minutes_high": 14,
+      "pages_viewed": 1,
+      "quiz_submissions": []
+    }
+  ],
+  "event_counts": {
+    "page_viewed": 2,
+    "quiz_viewed": 0,
+    "quiz_submitted": 0,
+    "other": 0
+  },
+  "submissions_and_grades": []
+}
