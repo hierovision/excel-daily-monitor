@@ -9,6 +9,15 @@
       "item": "Midterm Study Guide",
       "course": "Geometry EHS",
       "context_id": "193430"
+    },
+    {
+      "id": "29626480",
+      "at_utc": "2026-12-15T16:17:25.771Z",
+      "at": "2026-12-15T11:17:25",
+      "kind": "quiz_viewed",
+      "item": "Midterm Exam",
+      "course": "Geometry EHS",
+      "context_id": "53813"
     }
   ]
 }
