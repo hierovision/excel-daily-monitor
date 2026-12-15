@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "events": [
+    {
+      "id": "29624444",
+      "at_utc": "2026-12-15T15:47:10.946Z",
+      "at": "2026-12-15T10:47:10",
+      "kind": "page_viewed",
+      "item": "Midterm Study Guide",
+      "course": "Geometry EHS",
+      "context_id": "193430"
+    }
+  ]
+}
