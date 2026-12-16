@@ -27,6 +27,24 @@
       "item": "6.1 Angle Pairs at a Point",
       "course": "Geometry EHS",
       "context_id": "193377"
+    },
+    {
+      "id": "29673946",
+      "at_utc": "2026-12-16T16:38:08.414Z",
+      "at": "2026-12-16T11:38:08",
+      "kind": "page_viewed",
+      "item": "6.2 Parallel Lines & Transversals",
+      "course": "Geometry EHS",
+      "context_id": "193369"
+    },
+    {
+      "id": "29673975",
+      "at_utc": "2026-12-16T16:38:44.150Z",
+      "at": "2026-12-16T11:38:44",
+      "kind": "page_viewed",
+      "item": "6.3 Polygon Angle Sums",
+      "course": "Geometry EHS",
+      "context_id": "193372"
     }
   ]
 }
