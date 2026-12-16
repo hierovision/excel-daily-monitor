@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "events": [
+    {
+      "id": "29671329",
+      "at_utc": "2026-12-16T15:42:28.284Z",
+      "at": "2026-12-16T10:42:28",
+      "kind": "page_viewed",
+      "item": "Module 6 Overview",
+      "course": "Geometry EHS",
+      "context_id": "193375"
+    },
+    {
+      "id": "29671375",
+      "at_utc": "2026-12-16T15:44:00.260Z",
+      "at": "2026-12-16T10:44:00",
+      "kind": "page_viewed",
+      "item": "6.1 Angle Pairs at a Point",
+      "course": "Geometry EHS",
+      "context_id": "193377"
+    },
+    {
+      "id": "29671533",
+      "at_utc": "2026-12-16T15:47:24.241Z",
+      "at": "2026-12-16T10:47:24",
+      "kind": "page_viewed",
+      "item": "6.1 Angle Pairs at a Point",
+      "course": "Geometry EHS",
+      "context_id": "193377"
+    }
+  ]
+}
