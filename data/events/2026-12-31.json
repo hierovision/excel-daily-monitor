@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-31",
+  "events": [
+    {
+      "id": "30182351",
+      "at_utc": "2026-12-31T15:51:04.210Z",
+      "at": "2026-12-31T10:51:04",
+      "kind": "page_viewed",
+      "item": "Module 6 Wrap Up",
+      "course": "Geometry EHS",
+      "context_id": "193374"
+    },
+    {
+      "id": "30182360",
+      "at_utc": "2026-12-31T15:51:14.421Z",
+      "at": "2026-12-31T10:51:14",
+      "kind": "page_viewed",
+      "item": "Module 6 Wrap Up",
+      "course": "Geometry EHS",
+      "context_id": "193374"
+    },
+    {
+      "id": "30182585",
+      "at_utc": "2026-12-31T15:58:36.150Z",
+      "at": "2026-12-31T10:58:36",
+      "kind": "page_viewed",
+      "item": "Module 7 Overview",
+      "course": "Geometry EHS",
+      "context_id": "193386"
+    },
+    {
+      "id": "30182658",
+      "at_utc": "2026-12-31T16:02:19.606Z",
+      "at": "2026-12-31T11:02:19",
+      "kind": "page_viewed",
+      "item": "7.1 Circle Basics: Lines, Segments & Arcs",
+      "course": "Geometry EHS",
+      "context_id": "193384"
+    }
+  ]
+}
